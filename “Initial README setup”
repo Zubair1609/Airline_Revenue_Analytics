@@ -1,0 +1,46 @@
+# Airline_Revenue_Analytics
+
+End‑to‑end airline revenue management analytics project using SQL, Python, and Power BI. Covers KPIs like RASK, Yield, Load Factor, YOY growth, quarterly trends, and route profitability with clear dashboards and scripts
+
+-----
+# Airline Revenue Analytics
+
+## 📌 Project Overview
+This project focuses on **airline revenue management KPIs** and performance analysis.  
+It highlights my 05 years of experience in revenue management by analyzing traffic, fares, and profitability.
+
+## 🎯 Objectives
+- Calculate Yield per passenger (RASK)
+- Compute Load Factor (seats filled)
+- Analyze route profitability (high vs. low demand sectors)
+- Identify seasonal fare trends
+- Perform YOY and quarterly growth analysis
+
+## 📂 Datasets
+- T‑100 Domestic & International Segment Data
+- Global Aviation Industry Dataset
+- Kaggle Flight Price Dataset
+
+## 🛠️ Tools
+- SQL Server Express → KPI calculations
+- Python (Pandas, Matplotlib, Seaborn) → Trend analysis
+- Power BI → Revenue dashboard
+
+## 📊 Key Analyses & KPIs
+
+| **Analysis Area**       | **Sample KPI / Metric**                  | **Formula / Method**                          |
+|--------------------------|------------------------------------------|-----------------------------------------------|
+| Revenue Analysis         | YOY Revenue Growth                      | (Revenue this year ÷ Revenue last year) – 1   |
+| Passenger Growth         | YOY Passenger Growth                    | (Passengers this year ÷ Passengers last year) – 1 |
+| Quarterly Trends         | Revenue & Passenger by Quarter          | SQL GROUP BY Quarter                          |
+| Pricing Analysis         | Average Fare                            | Revenue ÷ Passengers                          |
+| Operational KPIs         | Load Factor                             | Passengers ÷ Seats                            |
+| Operational KPIs         | RASK                                    | Revenue ÷ ASM (Available Seat Km)             |
+| Operational KPIs         | Yield                                   | Revenue ÷ RPM (Revenue Passenger Km)          |
+| Route Profitability      | Profitability Index                     | Fare × Load Factor × Distance                 |
+| Comparative Analysis     | Domestic vs International Performance   | KPI benchmarking                              |
+
+## 📈 Deliverables
+- SQL scripts for KPIs
+- Jupyter notebooks for analysis
+- Power BI dashboard: **Revenue Trends & KPIs**
